@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "producer": "hve-squad-release-sync/v1",
+  "baseline": {
+    "tag": "v0.22.0",
+    "commitSha": "a8cc33d5973fb00f7f47ddb069d26db8fd8eed5f"
+  },
+  "release": {
+    "tag": "v0.23.1",
+    "commitSha": "e42d4800cffea68d8c8dde365dbe8557fbc15b97"
+  },
+  "hveCoreCommitSha": "35cda9b22393efe80333de26155ae32bba919536",
+  "contractFingerprint": "03007de96fad051e303233b27d14601509e00fae690b76b5bf892b7f82f76094",
+  "evaluationHead": "8494419a75b133fdbcf4c976dfb420bf8719239a",
+  "driftSummary": {
+    "assertion": 27,
+    "dependency": 345,
+    "mode": 1,
+    "resource": 380,
+    "role": 8,
+    "schema": 2
+  },
+  "promotionBlockers": [
+    "unknown-contract-drift: review adapter/schema/resource/assertion changes and update their executable evidence",
+    "unmapped-assertions: every added, removed or renamed numbered assertion requires reviewed ownership and evidence",
+    "candidate-pin-not-reviewed: update the supported manifest and API mirror only in the review branch",
+    "mechanical-conformance-unverified: the canonical inventory still has incomplete acceptance evidence"
+  ],
+  "observationStatus": "not observed",
+  "answerStatus": "not judged"
+}
